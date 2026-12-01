@@ -42,7 +42,7 @@ I also use mac
 ## Daily Joke
 
 <!--joke-start-->
-What is the best prefix for global variables? - //
+"We messed up the keming again guys."
 
 <!--joke-end-->
 
