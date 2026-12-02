@@ -42,7 +42,7 @@ I also use mac
 ## Daily Joke
 
 <!--joke-start-->
-"We messed up the keming again guys."
+What is the most used language in programming? - Profanity.
 
 <!--joke-end-->
 
