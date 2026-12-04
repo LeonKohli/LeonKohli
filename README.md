@@ -42,7 +42,7 @@ I also use mac
 ## Daily Joke
 
 <!--joke-start-->
-What is the most used language in programming? - Profanity.
+What do you call a developer who doesn't comment code? - A developer.
 
 <!--joke-end-->
 
