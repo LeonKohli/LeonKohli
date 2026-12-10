@@ -42,7 +42,7 @@ I also use mac
 ## Daily Joke
 
 <!--joke-start-->
-What is the best prefix for global variables? - //
+why do python programmers wear glasses? - Because they can't C.
 
 <!--joke-end-->
 
