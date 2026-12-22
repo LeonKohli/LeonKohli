@@ -42,8 +42,7 @@ I also use mac
 ## Daily Joke
 
 <!--joke-start-->
-A SQL statement walks into a bar and sees two tables.
-It approaches, and asks "may I join you?"
+I have a joke about Stack Overflow, but you would say it's a duplicate.
 
 <!--joke-end-->
 
