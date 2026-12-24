@@ -42,7 +42,7 @@ I also use mac
 ## Daily Joke
 
 <!--joke-start-->
-Why did the programmer jump on the table? - Because debug was on his screen.
+How can you tell an extroverted programmer? - He looks at YOUR shoes when he's talking.
 
 <!--joke-end-->
 
