@@ -42,7 +42,7 @@ I also use mac
 ## Daily Joke
 
 <!--joke-start-->
-Why did the programmer quit his job? - Because he didn't get arrays.
+Why did the JavaScript heap close shop? - It ran out of memory.
 
 <!--joke-end-->
 
