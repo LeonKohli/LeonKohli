@@ -42,7 +42,7 @@ I also use mac
 ## Daily Joke
 
 <!--joke-start-->
-Why did the programmer quit his job? - Because he didn't get arrays.
+What do you get if you lock a monkey in a room with a typewriter for 8 hours? - A regular expression.
 
 <!--joke-end-->
 
